@@ -34,19 +34,19 @@ export default function Home() {
 
       <h3>Leadership</h3>
       <p>
-        <strong>Jason Moss</strong>, Founder, President and Treasurer<br />
+        <strong>Jason Moss</strong>, Founder, President and Treasurer, Queen Creek, AZ<br />
         <a href="mailto:jason@givequest.org">jason@givequest.org</a>
       </p>
       <p>
-        <strong>Nick Whitney</strong>, Secretary
+        <strong>Nick Whitney</strong>, Secretary, Henderson, NV
       </p>
       <p>
-        <strong>Jarrod Lamb</strong>, Director
+        <strong>Jarrod Lamb</strong>, Director, Queen Creek, AZ
       </p>
 
       <h3>Our Sponsor</h3>
       <p>
-        Give Quest&apos;s overhead is sponsored by Quest Makers, a for-profit company, which also provides services to Give Quest at no charge. Jason Moss leads both organizations.
+        Give Quest&apos;s overhead is sponsored by Quest Makers, a for-profit company, which also provides services to Give Quest at no charge. This allows 100% of your donation to go to charitable purposes. Jason Moss leads both organizations.
       </p>
 
       <h2>How It Works</h2>
