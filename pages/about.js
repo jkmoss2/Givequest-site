@@ -18,9 +18,6 @@ export default function About() {
         <p>
           We believe in promoting virtues like honesty, integrity, kindness and hope. We think the world needs more of them, and that giving is a good place to practice.
         </p>
-        <p>
-          Soon you will be able to help choose the virtues we champion.
-        </p>
 
         <h2 id="funding">How we are funded</h2>
         <p>
