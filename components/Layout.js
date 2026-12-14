@@ -13,6 +13,7 @@ export default function Layout({ title, solid, children }) {
         <div className="wrap">
           <a className="brand" href="/">Give Quest</a>
           <nav>
+            <a href="/about">About</a>
             <a href="/#mission">Mission</a>
             <a href="/#how">How it works</a>
             <a href="/#leadership">Leadership</a>

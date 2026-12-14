@@ -21,17 +21,16 @@ export default function Home() {
         <img src={img('photo-1761566704064-796a21037500', 2000)} alt="Hikers on a ridge overlooking misty mountains at sunrise" />
         <div className="wrap">
           <p className="eyebrow">A 501(c)(3) nonprofit</p>
-          <h1>A quest<br />for good.</h1>
-          <p>We direct donations to charitable causes and invite our community to take part.</p>
+          <h1>What makes<br />a cause great?</h1>
+          <p>We are on a quest to find out, to support what we find, and to share what we learn with you.</p>
           <a className="btn" href="#how">See how it works</a>
         </div>
       </section>
 
       <section className="band">
         <div className="wrap">
-          <p>
-            Give Quest&apos;s overhead is sponsored by Quest Makers, a for-profit company, which also provides services to Give Quest at no charge. Because of that support, 100% of your donation goes to charitable work, whether through the organizations we support or, in time, causes we carry out ourselves. Jason Moss leads both organizations.
-          </p>
+          <h2>100% of your donation goes to charitable work.</h2>
+          <p>Our sponsor covers our overhead, so your gift can go to the cause. <a href="/about#funding">How we&apos;re funded</a></p>
         </div>
       </section>
 
