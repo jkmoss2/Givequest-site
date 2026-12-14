@@ -14,9 +14,12 @@ export default function About() {
           It started with something simple: we see others and want to help. We wondered whether there are better ways to give, and whether charity can be fun and still make a real difference. Give Quest is our quest to find out, in the open, and to share what we learn along the way.
         </p>
 
-        <h2>Coming: a vote on virtues</h2>
+        <h2>Virtues</h2>
         <p>
-          We want the public to help choose the virtues Give Quest stands for. Voting is not open yet.
+          We believe in promoting virtues like honesty, integrity, kindness and hope. We think the world needs more of them, and that giving is a good place to practice.
+        </p>
+        <p>
+          Soon you will be able to help choose the virtues we champion.
         </p>
 
         <h2 id="funding">How we are funded</h2>
