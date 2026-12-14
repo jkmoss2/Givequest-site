@@ -2,7 +2,7 @@ import Layout from '../components/Layout';
 
 export default function Terms() {
   return (
-    <Layout title="Terms of Use | Give Quest" solid>
+    <Layout path="/terms" description="Terms of use for the Give Quest website." title="Terms of Use | Give Quest" solid>
       <div className="wrap doc">
 
       <h1>Terms of Use</h1>

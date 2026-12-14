@@ -2,7 +2,7 @@ import Layout from '../components/Layout';
 
 export default function Privacy() {
   return (
-    <Layout title="Privacy Policy | Give Quest" solid>
+    <Layout path="/privacy" description="How Give Quest handles your information." title="Privacy Policy | Give Quest" solid>
       <div className="wrap doc">
 
       <h1>Privacy Policy</h1>

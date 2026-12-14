@@ -3,9 +3,10 @@ import Layout from '../components/Layout';
 const img = (id, w) => `https://images.unsplash.com/${id}?auto=format&fit=crop&w=${w}&q=80`;
 
 const steps = [
-  ['photo-1524146128017-b9dd0bfd2778', 'A compass resting on a map', 'Discover', 'We identify meaningful causes and look closely at the organizations serving them.'],
-  ['photo-1582213782179-e0d53f98f2ca', 'Hands stacked together', 'Give', 'We support them through direct charitable giving, qualified organizations and direct-impact initiatives.'],
+  ['photo-1524146128017-b9dd0bfd2778', 'A compass resting on a map', 'Explore', 'We identify meaningful causes and look closely at the organizations serving them.'],
+  ['photo-1582213782179-e0d53f98f2ca', 'Hands stacked together', 'Support', 'We support them through direct charitable giving, qualified organizations and direct-impact initiatives.'],
   ['photo-1684403531417-3db3f333b552', 'A group standing on a mountain summit', 'Share', 'We work to show what giving accomplishes, with a focus on transparency and trust.'],
+  [null, '', 'Grow', 'We take what we learn and explore deeper.'],
 ];
 
 export default function Home() {
@@ -31,6 +32,7 @@ export default function Home() {
       <section className="block" id="mission">
         <div className="wrap split">
           <div>
+            <img className="emblem" src="/brand/emblem.svg" alt="" />
             <p className="eyebrow">Our mission</p>
             <h2>To prove that charity can work, can be fun, and can change the world.</h2>
             <p>We are on a quest to do good, to seek out what makes a cause great, and to inspire everyone who joins us to live it.</p>
@@ -45,11 +47,11 @@ export default function Home() {
       <section className="block" id="how" style={{ paddingTop: 0 }}>
         <div className="wrap">
           <p className="eyebrow">How it works</p>
-          <h2>Discover. Give. Share.</h2>
-          <div className="cards">
+          <h2>Explore. Support. Share. Grow.</h2>
+          <div className="cards four">
             {steps.map(([id, alt, name, text]) => (
               <div className="card" key={name}>
-                <div className="top"><img src={img(id, 800)} alt={alt} /></div>
+                <div className="top">{id ? <img src={img(id, 800)} alt={alt} /> : <img className="art" src="/brand/emblem.svg" alt="" />}</div>
                 <div className="body"><h3>{name}</h3><p>{text}</p></div>
               </div>
             ))}
@@ -62,7 +64,7 @@ export default function Home() {
           <div>
             <p className="eyebrow">One quest at a time</p>
             <h2>What makes a cause great?</h2>
-            <p>We take on one cause at a time, look hard at who is serving it and how well, and give each quest a finish line.</p>
+            <p>We take on one cause at a time, look hard at who is serving it and how well, and keep learning as we go.</p>
           </div>
           <div>
             <p className="eyebrow">Our promise</p>
