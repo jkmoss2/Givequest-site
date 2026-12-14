@@ -21,10 +21,13 @@ export default function About() {
 
         <h2 id="funding">How we are funded</h2>
         <p>
+          <strong>Running a charity costs money, but you shouldn&apos;t have to pay for it.</strong>
+        </p>
+        <p>
           Quest Makers, a for-profit company, sponsors Give Quest&apos;s overhead and provides services to Give Quest at no charge. Because of that support, 100% of your donation goes to charitable work, whether through the organizations we support or, in time, causes we carry out ourselves.
         </p>
         <p>
-          Why a separate company? Running a quest takes work that costs money and earns revenue, and some of it does not belong inside a charity. Quest Makers carries that side, including staff and business activities, so Give Quest can stay simple and focused on charitable work. Jason Moss, Founder, President and Treasurer of Give Quest, also leads Quest Makers.
+          Why a separate company? Some of the work behind a quest, including earning revenue, does not belong inside a charity. Quest Makers carries that side, including staff and business activities, so Give Quest can stay simple and focused on charitable work. Jason Moss, Founder, President and Treasurer of Give Quest, also leads Quest Makers.
         </p>
 
         <h2>A few of the people behind Give Quest</h2>

@@ -24,7 +24,7 @@ export default function Home() {
       <section className="band">
         <div className="wrap">
           <h2>100% of your donation goes to charitable work.</h2>
-          <p>Our sponsor covers our overhead, so not one of your donated dollars pays for it. <a href="/about#funding">How we&apos;re funded</a></p>
+          <p>Running a charity costs money, but you shouldn&apos;t have to pay for it. Our sponsor does. <a href="/about#funding">How we&apos;re funded</a></p>
         </div>
       </section>
 
