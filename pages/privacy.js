@@ -1,4 +1,3 @@
-import Email from '../components/Email';
 import Layout from '../components/Layout';
 
 export default function Privacy() {
@@ -17,7 +16,7 @@ export default function Privacy() {
       </p>
 
       <p>
-        If you have questions about this policy, please use our <a href="/contact">contact form</a> or email us: <Email />.
+        If you have questions about this policy, please contact us at jason@givequest.org.
       </p>
 
       </div>
