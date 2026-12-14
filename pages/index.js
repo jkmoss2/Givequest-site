@@ -1,6 +1,13 @@
+import Head from 'next/head';
+import Footer from '../components/Footer';
+
 export default function Home() {
   return (
     <main style={{ fontFamily: 'Arial', padding: '40px', maxWidth: '800px', margin: 'auto', lineHeight: '1.6' }}>
+      <Head>
+        <title>Give Quest | 501(c)(3) Nonprofit</title>
+      </Head>
+
       <h1>GiveQuest</h1>
 
       <p>
@@ -20,6 +27,17 @@ export default function Home() {
         To create a system where impact grows through community engagement, awareness, and meaningful giving.
       </p>
 
+      <h2>About</h2>
+      <p>
+        Give Quest is an Arizona nonprofit corporation, incorporated in November 2024 and recognized by the IRS as a 501(c)(3) public charity.
+      </p>
+
+      <h3>Leadership</h3>
+      <p>
+        <strong>Jason Moss</strong>, Founder and President<br />
+        <a href="mailto:jason@givequest.org">jason@givequest.org</a>
+      </p>
+
       <h2>How It Works</h2>
       <p>
        GiveQuest identifies meaningful causes and supports them through direct charitable giving, qualified organizations, and mission-aligned direct-impact initiatives. Our model is designed to maximize transparency and impact—ensuring every dollar contributes to real-world charitable outcomes.
@@ -33,11 +51,7 @@ export default function Home() {
       <h2>Contact</h2>
       <p>Email: jason@givequest.org</p>
 
-      <hr style={{ margin: '40px 0' }} />
-
-      <p>
-        <a href="/privacy">Privacy Policy</a> | <a href="/terms">Terms of Use</a>
-      </p>
+      <Footer />
     </main>
   );
 }

@@ -1,6 +1,13 @@
+import Head from 'next/head';
+import Footer from '../components/Footer';
+
 export default function Terms() {
   return (
     <main style={{ fontFamily: 'Arial', padding: '40px', maxWidth: '800px', margin: 'auto', lineHeight: '1.6' }}>
+      <Head>
+        <title>Terms of Use | Give Quest</title>
+      </Head>
+
       <h1>Terms of Use</h1>
 
       <p>
@@ -15,9 +22,7 @@ export default function Terms() {
         GiveQuest may update this website and these terms from time to time.
       </p>
 
-      <p>
-        <a href="/">Return Home</a>
-      </p>
+      <Footer />
     </main>
   );
 }
