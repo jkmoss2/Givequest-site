@@ -12,7 +12,7 @@ export default function Privacy() {
       </p>
 
       <p>
-        We do not sell personal information. Information collected may be used for donation processing, donor and volunteer communication, legal compliance, and internal recordkeeping.
+        We do not sell personal information. Information collected may be used for donation processing, donor and volunteer communication, blocking spam on our contact form (through Cloudflare), legal compliance, and internal recordkeeping.
       </p>
 
       <p>

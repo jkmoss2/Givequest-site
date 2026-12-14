@@ -1,0 +1,12 @@
+# Contact-form handler for givequest.org. The site is on Vercel; this Worker lives on its own
+# hostname so the site's DNS records are not touched.
+# Deploy: npx wrangler deploy -c worker/wrangler.toml
+# One-time: npx wrangler secret put TURNSTILE_SECRET -c worker/wrangler.toml
+#           npx wrangler secret put LEAD_TO -c worker/wrangler.toml   (a verified destination address)
+name = "givequest-leads"
+main = "lead-worker.js"
+compatibility_date = "2025-09-01"
+routes = [ { pattern = "forms.givequest.org", custom_domain = true } ]
+
+[[send_email]]
+name = "LEADS"
