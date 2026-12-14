@@ -29,11 +29,11 @@ export default function About() {
           Jason Moss, Founder, President and Treasurer of Give Quest, also leads Quest Makers. The two are separate organizations.
         </p>
 
-        <h2>Board and officers</h2>
+        <h2>A few of the people behind Give Quest</h2>
         <p>
-          Jason Moss, Founder, President and Treasurer<br />
-          Nick Whitney, Secretary<br />
-          Jarrod Lamb, Director
+          Jason Moss, Founder, President and Treasurer, Queen Creek, AZ<br />
+          Nick Whitney, Secretary, Henderson, NV<br />
+          Jarrod Lamb, Director, Gilbert, AZ
         </p>
 
         <h2>Contact</h2>

@@ -8,12 +8,6 @@ const steps = [
   ['photo-1684403531417-3db3f333b552', 'A group standing on a mountain summit', 'Share', 'We work to show what giving accomplishes, with a focus on transparency and trust.'],
 ];
 
-const people = [
-  ['JM', 'Jason Moss', 'Founder, President and Treasurer', 'Queen Creek, AZ'],
-  ['NW', 'Nick Whitney', 'Secretary', 'Henderson, NV'],
-  ['JL', 'Jarrod Lamb', 'Director', 'Gilbert, AZ'],
-];
-
 export default function Home() {
   return (
     <Layout title="Give Quest | 501(c)(3) Nonprofit">
@@ -73,23 +67,7 @@ export default function Home() {
           <div>
             <p className="eyebrow">Our promise</p>
             <h2>Good or bad, we will tell you.</h2>
-            <p>We will share what we find. We will not claim a result we cannot show the arithmetic for. And we will say plainly who pays our bills.</p>
-          </div>
-        </div>
-      </section>
-
-      <section className="block people" id="leadership" style={{ paddingTop: 0 }}>
-        <div className="wrap">
-          <p className="eyebrow">Leadership</p>
-          <h2>The people behind Give Quest</h2>
-          <div className="cards">
-            {people.map(([initials, name, role, city]) => (
-              <div className="card" key={name}>
-                <div className="avatar" aria-hidden="true">{initials}</div>
-                <h3>{name}</h3>
-                <p>{role}<br />{city}</p>
-              </div>
-            ))}
+            <p>We will share what we find. We will not claim a result we cannot show the arithmetic for.</p>
           </div>
         </div>
       </section>
@@ -98,7 +76,7 @@ export default function Home() {
         <img src={img('photo-1589046207215-b5ee3097bafc', 2000)} alt="" />
         <div className="wrap">
           <h2>Join the quest</h2>
-          <p>Secure online giving is coming soon. We are working on a way to offer it with minimal fees, on a system Give Quest controls. Until then, we would love to hear from you.</p>
+          <p>Secure online giving is coming soon. We are working on the best way to offer it. Until then, we would love to hear from you.</p>
           <p className="actions">
             <span className="btn off" aria-disabled="true">Donate (coming soon)</span>
             <a className="btn" href="mailto:jason@givequest.org?subject=Volunteering%20with%20Give%20Quest">Volunteer with us</a>

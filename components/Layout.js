@@ -16,7 +16,6 @@ export default function Layout({ title, solid, children }) {
             <a href="/about">About</a>
             <a href="/#mission">Mission</a>
             <a href="/#how">How it works</a>
-            <a href="/#leadership">Leadership</a>
             <a href="/#contact">Contact</a>
           </nav>
         </div>
