@@ -9,7 +9,6 @@ const org = {
   legalName: 'GIVE QUEST',
   url: site,
   logo: `${site}/brand/share.png`,
-  email: 'jason@givequest.org',
   taxID: '33-1950737',
   nonprofitStatus: 'https://schema.org/Nonprofit501c3',
   foundingDate: '2024-11',

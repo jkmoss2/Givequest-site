@@ -105,7 +105,7 @@ export default function Measures() {
         </div>
         <p>Trend charts will appear once we have a few months of numbers.</p>
         <h2>Are we missing a metric that is important to track?</h2>
-        <p><a href="mailto:jason@givequest.org?subject=A%20metric%20you%20should%20track">Tell us what it is.</a></p>
+        <p><a href="/contact">Tell us what it is.</a></p>
       </div>
     </Layout>
   );

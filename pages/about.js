@@ -1,3 +1,4 @@
+import Email from '../components/Email';
 import Layout from '../components/Layout';
 
 export default function About() {
@@ -44,7 +45,7 @@ export default function About() {
         </ul>
 
         <h2>Contact</h2>
-        <p><a href="mailto:jason@givequest.org">jason@givequest.org</a></p>
+        <p><Email /></p>
       </div>
     </Layout>
   );

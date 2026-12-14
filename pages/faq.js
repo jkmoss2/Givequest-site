@@ -8,7 +8,7 @@ const faqs = [
   ['Who pays the overhead?', 'Quest Makers, a separate for-profit company led by our founder, Jason Moss, covers our overhead, staff and business expenses at no charge. We created it so that our overhead is never paid from your donation.'],
   ['Can I donate online?', 'Not yet. Secure online giving is coming soon.'],
   ['Are donations tax deductible?', 'Gifts to a 501(c)(3) public charity are generally tax deductible. Ask your tax advisor about your own situation.'],
-  ['How can I volunteer or get in touch?', 'Email jason@givequest.org.'],
+  ['How can I volunteer or get in touch?', 'Use the form on our contact page, givequest.org/contact.'],
   ['Where is Give Quest?', 'Our mailing address is 85 W Combs Rd, B101 #237, San Tan Valley, AZ 85140.'],
 ];
 

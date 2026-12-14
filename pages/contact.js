@@ -1,3 +1,4 @@
+import Email from '../components/Email';
 import { useEffect, useState } from 'react';
 import Layout from '../components/Layout';
 
@@ -23,7 +24,7 @@ export default function Contact() {
       <div className="wrap doc">
         <h1>Volunteer or write to us</h1>
         {status === 'sent' && <p className="note ok" role="status">Thank you. We got your message and will reply by email.</p>}
-        {status === 'error' && <p className="note bad" role="alert">That did not send. Please try again, or email jason@givequest.org.</p>}
+        {status === 'error' && <p className="note bad" role="alert">That did not send. Please try again, or email us: <Email />.</p>}
         <form className="contact" method="POST" action={ACTION}>
           <label>Your name<input name="name" type="text" required maxLength={120} autoComplete="name" /></label>
           <label>Your email<input name="email" type="email" required maxLength={200} autoComplete="email" /></label>
