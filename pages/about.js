@@ -9,6 +9,16 @@ export default function About() {
           Give Quest is an Arizona nonprofit corporation, incorporated in November 2024 and recognized by the IRS as a 501(c)(3) public charity. Our purposes include charitable giving to qualifying organizations and education to the public.
         </p>
 
+        <h2>Why we started</h2>
+        <p>
+          It started with something simple: we see others and want to help. We wondered whether there are better ways to give, and whether charity can be fun and still make a real difference. Give Quest is our quest to find out, in the open, and to share what we learn along the way.
+        </p>
+
+        <h2>Coming: a vote on virtues</h2>
+        <p>
+          We want the public to help choose the virtues Give Quest stands for. Voting is not open yet.
+        </p>
+
         <h2 id="funding">How we are funded</h2>
         <p>
           Quest Makers, a for-profit company, sponsors Give Quest&apos;s overhead and provides services to Give Quest at no charge. Because of that support, 100% of your donation goes to charitable work, whether through the organizations we support or, in time, causes we carry out ourselves.

@@ -30,7 +30,7 @@ export default function Home() {
       <section className="band">
         <div className="wrap">
           <h2>100% of your donation goes to charitable work.</h2>
-          <p>Our sponsor covers our overhead, so your gift can go to the cause. <a href="/about#funding">How we&apos;re funded</a></p>
+          <p>Our sponsor pays our overhead, so not one donated dollar does. <a href="/about#funding">How we&apos;re funded</a></p>
         </div>
       </section>
 
@@ -38,8 +38,8 @@ export default function Home() {
         <div className="wrap split">
           <div>
             <p className="eyebrow">Our mission</p>
-            <h2>Impact that grows when people join in.</h2>
-            <p>To create a system where impact grows through community engagement, awareness, and meaningful giving.</p>
+            <h2>To prove that charity can work, can be fun, and can change the world.</h2>
+            <p>We are on a quest to do good, to seek out what makes a cause great, and to inspire everyone who joins us to live it.</p>
             <p>Give Quest is an Arizona nonprofit corporation, incorporated in November 2024 and recognized by the IRS as a 501(c)(3) public charity. Our purposes include charitable giving and education to the public.</p>
           </div>
           <div className="photo">
@@ -59,6 +59,21 @@ export default function Home() {
                 <div className="body"><h3>{name}</h3><p>{text}</p></div>
               </div>
             ))}
+          </div>
+        </div>
+      </section>
+
+      <section className="block" style={{ paddingTop: 0 }}>
+        <div className="wrap split">
+          <div>
+            <p className="eyebrow">One quest at a time</p>
+            <h2>What makes a cause great?</h2>
+            <p>We take on one cause at a time, look hard at who is serving it and how well, and give each quest a finish line.</p>
+          </div>
+          <div>
+            <p className="eyebrow">Our promise</p>
+            <h2>Good or bad, we will tell you.</h2>
+            <p>We will share what we find. We will not claim a result we cannot show the arithmetic for. And we will say plainly who pays our bills.</p>
           </div>
         </div>
       </section>
@@ -84,7 +99,11 @@ export default function Home() {
         <div className="wrap">
           <h2>Join the quest</h2>
           <p>Secure online giving is coming soon. We are working on a way to offer it with minimal fees, on a system Give Quest controls. Until then, we would love to hear from you.</p>
-          <a className="btn" href="mailto:jason@givequest.org">Email jason@givequest.org</a>
+          <p className="actions">
+            <span className="btn off" aria-disabled="true">Donate (coming soon)</span>
+            <a className="btn" href="mailto:jason@givequest.org?subject=Volunteering%20with%20Give%20Quest">Volunteer with us</a>
+            <a className="btn ghost" href="mailto:jason@givequest.org">Email us</a>
+          </p>
         </div>
       </section>
     </Layout>

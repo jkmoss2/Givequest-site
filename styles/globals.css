@@ -48,3 +48,6 @@ section.block{padding:96px 0}
 .nav a{white-space:nowrap}
 .band a{color:var(--gold)}
 .doc h2{margin-top:48px;font-size:1.7rem}
+.cta .actions{display:flex;gap:14px;justify-content:center;flex-wrap:wrap;max-width:none}
+.btn.off{opacity:.6;cursor:default}
+.btn.ghost{background:transparent;color:#fff;border:2px solid #fff}
