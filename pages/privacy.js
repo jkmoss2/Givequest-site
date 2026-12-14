@@ -1,12 +1,9 @@
-import Head from 'next/head';
-import Footer from '../components/Footer';
+import Layout from '../components/Layout';
 
 export default function Privacy() {
   return (
-    <main style={{ fontFamily: 'Arial', padding: '40px', maxWidth: '800px', margin: 'auto', lineHeight: '1.6' }}>
-      <Head>
-        <title>Privacy Policy | Give Quest</title>
-      </Head>
+    <Layout title="Privacy Policy | Give Quest" solid>
+      <div className="wrap doc">
 
       <h1>Privacy Policy</h1>
 
@@ -22,7 +19,7 @@ export default function Privacy() {
         If you have questions about this policy, please contact us at jason@givequest.org.
       </p>
 
-      <Footer />
-    </main>
+      </div>
+    </Layout>
   );
 }
