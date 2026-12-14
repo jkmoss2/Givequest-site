@@ -31,7 +31,7 @@ export default function Home() {
       </p>
 
       <h2>Contact</h2>
-      <p>Email: jason.rcpre@gmail.com</p>
+      <p>Email: jason@givequest.org</p>
 
       <hr style={{ margin: '40px 0' }} />
 
