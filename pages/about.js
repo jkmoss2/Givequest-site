@@ -24,7 +24,7 @@ export default function About() {
           <strong>Running a charity costs money, but you shouldn&apos;t have to pay for it.</strong>
         </p>
         <p>
-          Quest Makers, a separate for-profit company led by our founder, Jason Moss, covers our overhead, staff and business expenses at no charge. We created it so that our overhead is never paid from your donation. So 100% of your donation goes to the cause.
+          Quest Makers, a separate for-profit company led by our founder, Jason Moss, covers our overhead, staff and business expenses at no charge. We created it so that our overhead is never paid from your donation. So 100% of your donation goes to charitable work.
         </p>
 
         <h2>A few of the people behind Give Quest</h2>

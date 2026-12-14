@@ -2,9 +2,8 @@ import Layout from '../components/Layout';
 
 const stats = [
   ['IRS status', '501(c)(3) public charity'],
-  ['Latest annual filing', 'Form 990-N for 2025'],
   ['Overhead', 'Covered by Quest Makers at no charge'],
-  ['Startup donations from our founder', '$35,000'],
+  ['Startup donations from our board', '$35,000'],
   ['Given to causes so far', '$0'],
 ];
 
@@ -35,6 +34,7 @@ export default function Open() {
           ))}
         </dl>
         <p>We are just getting started. Each grant will be listed here.</p>
+        <p><a href="/measures">See what we measure</a></p>
         <h2>What we have learned</h2>
         <p>We will add more lessons here as we go.</p>
         <ol className="timeline">

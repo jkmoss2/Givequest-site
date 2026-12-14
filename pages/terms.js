@@ -8,7 +8,7 @@ export default function Terms() {
       <h1>Terms of Use</h1>
 
       <p>
-        By using this website, you agree to use it only for lawful purposes and in a way consistent with the mission of GiveQuest.
+        By using this website, you agree to use it only for lawful purposes and in a way consistent with the mission of Give Quest.
       </p>
 
       <p>
@@ -16,7 +16,7 @@ export default function Terms() {
       </p>
 
       <p>
-        GiveQuest may update this website and these terms from time to time.
+        Give Quest may update this website and these terms from time to time.
       </p>
 
       </div>
