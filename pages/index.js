@@ -34,8 +34,19 @@ export default function Home() {
 
       <h3>Leadership</h3>
       <p>
-        <strong>Jason Moss</strong>, Founder and President<br />
+        <strong>Jason Moss</strong>, Founder, President and Treasurer<br />
         <a href="mailto:jason@givequest.org">jason@givequest.org</a>
+      </p>
+      <p>
+        <strong>Nick Whitney</strong>, Secretary
+      </p>
+      <p>
+        <strong>Jarrod Lamb</strong>, Director
+      </p>
+
+      <h3>Our Sponsor</h3>
+      <p>
+        Give Quest&apos;s overhead is sponsored by Quest Makers, a for-profit company, which also provides services to Give Quest at no charge. Jason Moss leads both organizations.
       </p>
 
       <h2>How It Works</h2>
