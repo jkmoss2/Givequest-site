@@ -41,12 +41,12 @@ export default function Home() {
         <strong>Nick Whitney</strong>, Secretary, Henderson, NV
       </p>
       <p>
-        <strong>Jarrod Lamb</strong>, Director, Queen Creek, AZ
+        <strong>Jarrod Lamb</strong>, Director, Gilbert, AZ
       </p>
 
       <h3>Our Sponsor</h3>
       <p>
-        Give Quest&apos;s overhead is sponsored by Quest Makers, a for-profit company, which also provides services to Give Quest at no charge. This allows 100% of your donation to go to charitable purposes. Jason Moss leads both organizations.
+        Give Quest&apos;s overhead is sponsored by Quest Makers, a for-profit company, which also provides services to Give Quest at no charge. Because of that support, 100% of your donation goes to charitable work, whether through the organizations we support or, in time, causes we carry out ourselves. Jason Moss leads both organizations.
       </p>
 
       <h2>How It Works</h2>
