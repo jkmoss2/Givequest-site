@@ -8,11 +8,11 @@ export default function Privacy() {
       <h1>Privacy Policy</h1>
 
       <p>
-        Give Quest respects your privacy. We may collect basic contact and donation information in order to communicate with donors, process contributions, and support our charitable mission.
+        Give Quest respects your privacy. We may collect basic contact and donation information in order to communicate with donors and volunteers, answer messages, process contributions, and support our charitable mission.
       </p>
 
       <p>
-        We do not sell personal information. Information collected may be used for donation processing, donor communication, legal compliance, and internal recordkeeping.
+        We do not sell personal information. Information collected may be used for donation processing, donor and volunteer communication, legal compliance, and internal recordkeeping.
       </p>
 
       <p>

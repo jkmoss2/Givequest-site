@@ -81,8 +81,8 @@ export default function Home() {
           <p>Secure online giving is coming soon. We are working on the best way to offer it. Until then, we would love to hear from you.</p>
           <p className="actions">
             <span className="btn off" aria-disabled="true">Donate (coming soon)</span>
-            <a className="btn" href="mailto:jason@givequest.org?subject=Volunteering%20with%20Give%20Quest">Volunteer with us</a>
-            <a className="btn ghost" href="mailto:jason@givequest.org">Email us</a>
+            <a className="btn" href="https://docs.google.com/forms/d/e/1FAIpQLScSPDd8Ua3kqxOH1heYcM0P1SlyYpPd0h1DoYAvpLhcPilJiQ/viewform" target="_blank" rel="noopener noreferrer">Volunteer with us</a>
+            <a className="btn ghost" href="https://docs.google.com/forms/d/e/1FAIpQLScSPDd8Ua3kqxOH1heYcM0P1SlyYpPd0h1DoYAvpLhcPilJiQ/viewform" target="_blank" rel="noopener noreferrer">Write to us</a>
           </p>
         </div>
       </section>
