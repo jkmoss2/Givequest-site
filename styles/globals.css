@@ -51,3 +51,4 @@ section.block{padding:96px 0}
 .cta .actions{display:flex;gap:14px;justify-content:center;flex-wrap:wrap;max-width:none}
 .btn.off{opacity:.6;cursor:default}
 .btn.ghost{background:transparent;color:#fff;border:2px solid #fff}
+.faces{list-style:none;padding:0}.faces li{display:flex;align-items:center;gap:14px;margin-bottom:14px}.face{width:64px;height:64px;flex:none;border-radius:50%;object-fit:cover;object-position:top;background:var(--line);display:grid;place-items:center;font-weight:700;color:var(--deep)}

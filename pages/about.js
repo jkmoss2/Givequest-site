@@ -28,11 +28,20 @@ export default function About() {
         </p>
 
         <h2>A few of the people behind Give Quest</h2>
-        <p>
-          Jason Moss, Founder, President and Treasurer, Queen Creek, AZ<br />
-          Nick Whitney, Secretary, Henderson, NV<br />
-          Jarrod Lamb, Director, Gilbert, AZ
-        </p>
+        <ul className="faces">
+          <li>
+            <img className="face" src="/people/jason.jpg" alt="Jason Moss" />
+            <span>Jason Moss, Founder, President and Treasurer, Queen Creek, AZ</span>
+          </li>
+          <li>
+            <img className="face" src="/people/nick.png" alt="Nick Whitney" />
+            <span>Nick Whitney, Secretary, Henderson, NV</span>
+          </li>
+          <li>
+            <img className="face" src="/people/jarrod.jpg" alt="Jarrod Lamb" />
+            <span>Jarrod Lamb, Director, Gilbert, AZ</span>
+          </li>
+        </ul>
 
         <h2>Contact</h2>
         <p><a href="mailto:jason@givequest.org">jason@givequest.org</a></p>
