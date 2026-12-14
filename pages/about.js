@@ -30,7 +30,7 @@ export default function About() {
         <h2>A few of the people behind Give Quest</h2>
         <ul className="faces">
           <li>
-            <img className="face" src="/people/jason.jpg" alt="Jason Moss" />
+            <img className="face" src="/people/jason-2.jpg" alt="Jason Moss" />
             <span>Jason Moss, Founder, President and Treasurer, Queen Creek, AZ</span>
           </li>
           <li>
