@@ -83,7 +83,7 @@ export default function Home() {
         <img src={img('photo-1589046207215-b5ee3097bafc', 2000)} alt="" />
         <div className="wrap">
           <h2>Join the quest</h2>
-          <p>Secure donation options will be available shortly. Until then, we would love to hear from you.</p>
+          <p>Secure online giving is coming soon. We are working on a way to offer it with minimal fees, on a system Give Quest controls. Until then, we would love to hear from you.</p>
           <a className="btn" href="mailto:jason@givequest.org">Email jason@givequest.org</a>
         </div>
       </section>
