@@ -37,8 +37,8 @@ const groups = [
     ['0', 'Grants that fell short'],
   ]],
   ['Staying a sound charity', 'What we watch to keep faith with the rules.', [
-    [NA, 'Public support ratio'],
-    [NA, 'Share from our largest donor'],
+    ['0%', 'Public support ratio'],
+    ['100%', 'Share from our largest donor'],
     [NA, 'Yearly receipts'],
     [NA, 'Donations by state'],
     [NA, 'Give Quest expenses'],
