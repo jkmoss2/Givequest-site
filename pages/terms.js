@@ -12,7 +12,7 @@ export default function Terms() {
       </p>
 
       <p>
-        Information on this site is provided for general informational and charitable giving purposes. Donations are generally non-refundable, but requests made in error may be reviewed on a case-by-case basis.
+        Information on this site is provided for general informational and charitable giving purposes. Donations are generally final. Mistakes reported within 60 days are refunded to the original card or bank account; see our <a href="/refunds">Refund Policy</a>.
       </p>
 
       <p>

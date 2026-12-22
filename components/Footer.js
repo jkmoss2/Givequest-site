@@ -10,7 +10,7 @@ export default function Footer() {
           <a href="mailto:jason@givequest.org">jason@givequest.org</a>
         </p>
         <p>
-          <a href="/">Home</a> | <a href="/about">About and funding</a> | <a href="/faq">Questions</a> | <a href="/open">Open</a> | <a href="/measures">What we measure</a> | <a href="/privacy">Privacy Policy</a> | <a href="/terms">Terms of Use</a>
+          <a href="/">Home</a> | <a href="/about">About and funding</a> | <a href="/faq">Questions</a> | <a href="/open">Open</a> | <a href="/measures">What we measure</a> | <a href="/privacy">Privacy Policy</a> | <a href="/terms">Terms of Use</a> | <a href="/refunds">Refund Policy</a>
         </p>
         <p className="small">Photography from Unsplash is illustrative and does not depict Give Quest programs or recipients.</p>
       </div>
